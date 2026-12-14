@@ -30,7 +30,7 @@ stages {
         }
     }
 
-    stage('Terraform Init') {
+    stage('Terraform init') {
         steps {
             sh """
             terraform init -reconfigure \
