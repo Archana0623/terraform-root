@@ -15,5 +15,6 @@ terraform {
      region         = "us-east-1"
      dynamodb_table = "myproject-lockfile"
      encrypt        = true
+     use_lockfile   = true
    }
 }
