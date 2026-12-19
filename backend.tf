@@ -10,10 +10,10 @@ terraform {
 
 
    backend "s3" {
-     bucket         = "mydev-project-terraform-sample-batch-3334"
+     bucket         = "myproject-aws-s3-bucket-batch-33"
      key            = "infra/terraform.tfstate"
-     region         = "ap-south-1"
-     dynamodb_table = "my-dynamodb-table"
+     region         = "us-east-1"
+     dynamodb_table = "myproject-lockfile"
      encrypt        = true
    }
 }
